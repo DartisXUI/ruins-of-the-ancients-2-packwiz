@@ -1,6 +1,6 @@
 name = "JEI Integration"
 filename = "jeiintegration_1.12.2-1.6.0.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
