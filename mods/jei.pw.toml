@@ -1,6 +1,6 @@
 name = "Just Enough Items (JEI)"
 filename = "jei_1.12.2-4.24.0.1043.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"
